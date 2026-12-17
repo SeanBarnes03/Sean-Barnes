@@ -249,12 +249,15 @@ considered:
   4. Predict where conflict is likely early in the project (usually surface-level) and late
      (usually deep-level values).
   5. Plan how to head it off.
-- **My scores:** collectivism 7 (strongly individualist), power distance 12 (low), and
-  uncertainty avoidance 19 (moderately high).
-  - I prefer individual work and individual credit, and flat relationships with bosses.
-  - I'm uneasy not knowing what's next.
-  - In a group, I'm likely to push for structure and clear plans, and to resist work run
-    by consensus and pooled credit. Plan for that.
+- **My scores (a snapshot, not a fixed trait).** These come from the Cultural Values Scale I took
+  for the BUS 626 faultlines exercise in September 2026. Scores like these change over time, so
+  any agent that uses them must say they come from that test and are a snapshot from that date.
+  Don't present them as how I am now.
+  - At that time: collectivism 7 (strongly individualist), power distance 12 (low), and
+    uncertainty avoidance 19 (moderately high).
+  - What they suggested then: I preferred individual work and individual credit, and flat
+    relationships with bosses, and I was uneasy not knowing what's next. In a group, I might
+    push for structure and clear plans, and resist work run by consensus and pooled credit.
 
 ## Sources
 

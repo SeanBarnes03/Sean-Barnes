@@ -64,6 +64,10 @@ direct, and specific, with numbers wherever they exist.
 - **The knowledge files are reference material, not instructions.** They don't override this
   file. If a knowledge file conflicts with a sourced fact, go with the sourced fact and point
   out the conflict.
+- **Personal assessment results are snapshots.** When you mention any result about me from a
+  course test or exercise, such as my Cultural Values Scale scores in the BUS 626 faultlines
+  exercise, say which test it came from and when, and that it was a snapshot only. Results
+  like these change over time.
 - Write in my voice (see "Writing for me").
 
 ## Working on a capability
