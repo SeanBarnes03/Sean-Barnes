@@ -9,7 +9,7 @@ learned").
 | --- | --- | --- |
 | `statistics.md` | BUS 619, Statistics for Managers | DCOVA; describing data; probability; binomial, Poisson, hypergeometric and normal distributions; the Excel functions I use |
 | `accounting.md` | BUS 624, Accounting for Managers | Financial: statements, the effects template, ratios (ROE, RNOA), revenue, liabilities, equity, investments, pensions, taxes, cash flow. Managerial: cost behavior, CVP, relevant costs, product costing, ABC, allocation, pricing, budgets, variances |
-| `organizational-behavior.md` | BUS 626, Organizational Behavior and Leadership | Zeitgeist leadership (six forces), the leader rubric, intent–means–outcomes, how I argue a leadership verdict, team contracts |
+| `organizational-behavior.md` | BUS 626, Organizational Behavior and Leadership | Zeitgeist leadership (six forces), the leader rubric, intent–means–outcomes, how I argue a leadership verdict, interactive presentation formats, conflict modes, Hofstede and Trompenaars, faultlines, team contracts |
 
 **Economics (BUS 620):** the Drive folder is empty. The economics I learned is already in this
 repository, in `capabilities/economic-research/`, `capabilities/marginal-analysis/` and
