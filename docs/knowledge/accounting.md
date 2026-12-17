@@ -107,6 +107,24 @@ Liabilities | Contributed capital | Earned capital ‖ Revenue | Expense | Net i
 | Liabilities to equity | Total liabilities ÷ Equity |
 | Cash-flow % | Cash-flow line ÷ Sales. The biggest investing outflow % means the most expansion. |
 
+**Solvency, coverage and liquidity** (class slide, "Key Financial Ratios for MBA Students"). No
+single ratio tells the whole story: combine them, and compare with industry benchmarks and the
+trend over time.
+
+| Category | Ratio | Formula | What it measures |
+|---|---|---|---|
+| Capital structure (solvency): how much debt is owed and when it matures | Liabilities to equity | Total liabilities ÷ total equity | How much the company relies on creditor financing |
+| | Debt to equity | Total debt ÷ total equity | Separates debt obligations from operating creditors |
+| Coverage: how big and how steady cash flows are against debt payments | Times interest earned | EBIT ÷ gross interest expense | Operating income available to pay interest; assumes principal will be refinanced |
+| | Cash from operations to total debt | CFO ÷ total debt | Ability to generate cash to cover debt payments as they come due |
+| Liquidity: cash available, cash generated, and cash that can be raised on short notice | Current ratio | Current assets ÷ current liabilities | Cash available on short notice for liabilities due within a year |
+| | Quick ratio | (Cash + marketable securities + A/R) ÷ current liabilities | Only the most liquid assets; leaves out inventory and prepaids |
+
+- Watch for debt that is about to mature. When it moves into current liabilities, the current
+  ratio drops even though nothing else changed (NeoGenomics in 2024).
+- TIE is negative whenever EBIT is a loss. Report the number, but say what it means: interest
+  isn't covered by earnings.
+
 **Operating focus (RNOA).** ROE splits into an operating return and a nonoperating return.
 In this course, **cash and investments are nonoperating**.
 - **NOPAT** = operating income − [tax expense + net nonoperating expense × statutory t].
